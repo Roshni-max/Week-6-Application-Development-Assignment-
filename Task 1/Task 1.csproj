@@ -1,0 +1,18 @@
+﻿<!-- This is the project file for our C# console application -->
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- This tells the compiler that the output will be a console program -->
+    <OutputType>Exe</OutputType>
+
+    <!-- Target framework version (using .NET 8 for best compatibility) -->
+    <TargetFramework>net8.0</TargetFramework>
+
+    <!-- Enables automatic "using" statements for common namespaces -->
+    <ImplicitUsings>enable</ImplicitUsings>
+
+    <!-- Enables nullable reference type checking -->
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+</Project>
